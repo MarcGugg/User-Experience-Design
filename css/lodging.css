@@ -1,0 +1,66 @@
+:root{
+  --ocean:#0077b6;
+  --deep:#023047;
+  --teal:#2a9d8f;
+  --sand:#f4e7c5;
+  --sun:#ffb703;
+  --coral:#e76f51;
+  --light:#f8fafc;
+  --card:#ffffff;
+  --text:#1f2937;
+  --muted:#64748b;
+  --shadow:0 12px 30px rgba(2,48,71,.14);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#e6f7fb 0%,#fff8e7 48%,#f8fafc 100%);color:var(--text);line-height:1.6}
+a{color:var(--ocean);text-decoration:none;font-weight:700}
+a:hover{text-decoration:underline}
+.navbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:18px 28px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 4px 18px rgba(2,48,71,.10)}
+.navbar::before{content:'Taniti';font-size:1.35rem;font-weight:900;color:var(--deep);margin-right:auto;letter-spacing:.04em}
+.navbar a{color:var(--deep);padding:8px 12px;border-radius:999px;font-size:.95rem}
+.navbar a:hover,.navbar .active{background:var(--ocean);color:#fff;text-decoration:none}
+.nav-title,.navbar span{font-weight:900;color:var(--deep);margin-right:auto}
+.page-header,.hero,.large-image{min-height:260px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 24px;color:#fff;background:linear-gradient(135deg,rgba(2,48,71,.88),rgba(0,119,182,.78)),radial-gradient(circle at 30% 20%,rgba(255,183,3,.55),transparent 35%)}
+.hero{min-height:390px}
+.large-image{min-height:360px}
+h1{font-size:clamp(2rem,5vw,4rem);line-height:1.1;margin:8px 0;font-weight:900}
+h2{font-size:clamp(1.5rem,3vw,2.35rem);color:var(--deep);margin:0 0 18px;text-align:center}
+h3{font-size:1.25rem;color:var(--deep);margin:10px 0 4px}
+p{margin:6px 0;color:inherit}.page-header p,.hero p,.large-image p{font-size:1.15rem;color:#eaf8ff}
+main{width:min(1120px,92%);margin:34px auto}.section,.filters,.map,.map-section,.info,.faq,.listings,.restaurant-cards,.options,form{background:rgba(255,255,255,.92);border:1px solid rgba(2,48,71,.08);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px;margin:26px 0}
+.button,button,form button{display:inline-block;border:0;border-radius:999px;background:var(--coral);color:#fff;padding:11px 18px;margin:6px;font-weight:800;box-shadow:0 8px 18px rgba(231,111,81,.25);cursor:pointer}
+.button:hover,button:hover,form button:hover{background:#cf5d43;text-decoration:none}.filters{text-align:center}.filters button{background:#fff;color:var(--deep);border:1px solid rgba(0,119,182,.25);box-shadow:none}.filters button:hover{background:var(--teal);color:#fff}
+.cards,.quick-links,.related,.gallery div{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}.card,.hotel-card,.restaurant-card,.options article,.related span,.gallery span{background:var(--card);border-radius:16px;border:1px solid rgba(2,48,71,.08);padding:26px;box-shadow:0 8px 22px rgba(2,48,71,.09);text-align:left}
+.card:hover,.hotel-card:hover,.restaurant-card:hover,.options article:hover{transform:translateY(-3px);transition:.2s ease;box-shadow:0 14px 30px rgba(2,48,71,.16)}
+.image-placeholder,.hotel-card div,.restaurant-card div,.gallery span{min-height:110px;border-radius:14px;background:linear-gradient(135deg,#bdefff,#ffe7a3);display:flex;align-items:center;justify-content:center;color:var(--deep);font-weight:800;text-align:center;margin-bottom:14px}
+ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;list-style:none;padding:0;margin:0}li{background:#f0fbff;border-left:5px solid var(--teal);border-radius:12px;padding:14px;font-weight:700}
+form{max-width:760px;margin:30px auto}label{display:block;text-align:left;margin:14px 0;font-weight:800;color:var(--deep)}input,select,textarea{width:100%;margin-top:6px;border:1px solid #cbd5e1;border-radius:12px;padding:12px;font:inherit;background:#fff}textarea{min-height:120px;resize:vertical}details{background:#fff;border:1px solid rgba(2,48,71,.1);border-radius:14px;margin:14px 0;padding:16px;box-shadow:0 6px 16px rgba(2,48,71,.08)}summary{font-weight:900;color:var(--deep);cursor:pointer}footer{text-align:center;background:var(--deep);color:#fff;padding:28px;margin-top:40px}footer a{color:#fff}.map,.map-section{min-height:210px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#ffffff,#e0f7ff)}
+@media(max-width:700px){.navbar{justify-content:flex-start}.navbar::before{width:100%;margin-right:0}.section,.filters,.map,.map-section,.info,.faq,.listings,.restaurant-cards,.options,form{padding:22px}.hero{min-height:320px}}
+.listings{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.listings h2{grid-column:1/-1}.hotel-card{text-align:left}.hotel-card a:last-child{display:inline-block;background:var(--coral);color:#fff;border-radius:999px;padding:8px 14px;margin-left:8px}
+
+
+.listings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.hotel-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    padding: 20px;
+    text-align: center;
+}
+
+.hotel-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
