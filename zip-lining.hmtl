@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taniti Tourism | Zip-Lining</title>
+  <link rel="stylesheet" href="css/attraction-detail.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <span>LOGO</span>
+    <a href="index.html">Home</a>
+    <a class="active" href="attractions.html">Attractions</a>
+    <a href="lodging.html">Lodging</a>
+    <a href="restaurants.html">Restaurants</a>
+    <a href="transportation.html">Transportation</a>
+    <a href="booking.html">Book Now</a>
+  </nav>
+
+  <header class="large-image">
+    <h1>Rainforest Zip-Lining</h1>
+    <img src="photos/ziplining.jpg" alt="Visitor zip-lining above the Taniti rainforest" />
+    <p>See the rainforest from above on an exciting zip-line adventure.</p>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>Details</h2>
+      <ul>
+        <li><strong>Hours:</strong> Tours are offered from 8:00 a.m. to 5:00 p.m.</li>
+        <li><strong>Cost:</strong> Prices vary according to course length.</li>
+        <li><strong>Included:</strong> Helmet, harness, safety equipment, and guided instruction.</li>
+        <li><strong>Requirements:</strong> Age, height, and weight restrictions may apply.</li>
+      </ul>
+    </section>
+
+    <section class="section gallery">
+      <h2>Gallery</h2>
+      <div>
+        <span><img src="photos/zipline1.jpg" alt="Zip-line platform in the rainforest" /></span>
+        <span><img src="photos/zipline2.jpg" alt="Visitor traveling along a zip line" /></span>
+        <span><img src="photos/zipline3.jpg" alt="View over the Taniti rainforest" /></span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Booking and Reservations</h2>
+      <p>Choose from beginner and extended rainforest courses.</p>
+      <a class="button" href="booking.html">Book Zip-Line Adventure</a>
+    </section>
+
+    <section class="section">
+      <h2>Related Activities</h2>
+      <div class="related">
+        <span>
+          Rainforest Tour
+          <img src="photos/rainforest.png" alt="Taniti rainforest" />
+        </span>
+        <span>
+          Volcano Hike
+          <img src="photos/volcano.png" alt="Taniti volcano" />
+        </span>
+        <span>
+          Hiking
+          <img src="photos/hiking.png" alt="Hiking trail in Taniti" />
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="contact.html">Contact</a> |
+    Accessibility |
+    Social Media |
+    <a href="faq.html">FAQ</a> |
+    Copyright
+  </footer>
+</body>
+</html>

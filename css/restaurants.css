@@ -38,3 +38,39 @@ ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12p
 form{max-width:760px;margin:30px auto}label{display:block;text-align:left;margin:14px 0;font-weight:800;color:var(--deep)}input,select,textarea{width:100%;margin-top:6px;border:1px solid #cbd5e1;border-radius:12px;padding:12px;font:inherit;background:#fff}textarea{min-height:120px;resize:vertical}details{background:#fff;border:1px solid rgba(2,48,71,.1);border-radius:14px;margin:14px 0;padding:16px;box-shadow:0 6px 16px rgba(2,48,71,.08)}summary{font-weight:900;color:var(--deep);cursor:pointer}footer{text-align:center;background:var(--deep);color:#fff;padding:28px;margin-top:40px}footer a{color:#fff}.map,.map-section{min-height:210px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#ffffff,#e0f7ff)}
 @media(max-width:700px){.navbar{justify-content:flex-start}.navbar::before{width:100%;margin-right:0}.section,.filters,.map,.map-section,.info,.faq,.listings,.restaurant-cards,.options,form{padding:22px}.hero{min-height:320px}}
 .restaurant-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.restaurant-cards h2{grid-column:1/-1}.restaurant-card a{margin-right:10px}
+
+.restaurant-cards{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+}
+
+.restaurant-cards h2{
+    grid-column:1 / -1;
+}
+
+.restaurant-card{
+    display:flex;
+    flex-direction:column;
+    background:var(--card);
+    border-radius:16px;
+    border:1px solid rgba(2,48,71,.08);
+    padding:20px;
+    box-shadow:0 8px 22px rgba(2,48,71,.09);
+    height:100%;
+}
+
+.restaurant-card div{
+    width:100%;
+    height:180px;
+    overflow:hidden;
+    border-radius:12px;
+    margin-bottom:16px;
+}
+
+.restaurant-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
